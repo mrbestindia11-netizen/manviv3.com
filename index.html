@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIG MUMBAI GAME - Official Club</title>
+    <style>
+        /* Reset and Premium Fonts */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
+
+        /* Mobile First Premium Container */
+        .lp-container {
+            width: 100%;
+            max-width: 480px;
+            background: linear-gradient(145deg, #151515, #1f1f1f);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7), 0 0 15px rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+            position: relative;
+        }
+
+        /* Banner Style */
+        .banner-wrapper {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 2.1 / 1;
+        }
+
+        .banner-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Logo Area (Overlapping the banner nicely) */
+        .logo-wrapper {
+            width: 130px;
+            height: 130px;
+            margin: -65px auto 15px auto;
+            position: relative;
+            z-index: 2;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, #d4af37, #f3e5ab);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background-color: #000;
+        }
+
+        /* Content Styles */
+        .content {
+            padding: 20px 25px 35px 25px;
+        }
+
+        .game-title {
+            font-size: 28px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: linear-gradient(45deg, #ffe066, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 5px;
+            text-shadow: 0px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .game-subtitle {
+            font-size: 14px;
+            color: #b3b3b3;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        /* Feature Badges */
+        .badges-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .badge-box {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .badge-box span {
+            display: block;
+            font-size: 11px;
+            color: #888;
+            text-transform: uppercase;
+        }
+
+        .badge-box strong {
+            display: block;
+            font-size: 14px;
+            color: #fff;
+            margin-top: 2px;
+        }
+
+        /* Premium Telegram Button */
+        .cta-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #0088cc, #006699);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 700;
+            padding: 16px 30px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 6px 20px rgba(0, 136, 204, 0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Pulse / Glow Animation */
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .cta-btn:active {
+            transform: scale(0.98);
+            box-shadow: 0 3px 10px rgba(0, 136, 204, 0.2);
+        }
+
+        /* Shimmer effect automatic animation */
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .cta-btn {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 136, 204, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 136, 204, 0); }
+        }
+
+        /* SVG Icon alignment */
+        .cta-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lp-container">
+        
+        <div class="banner-wrapper">
+            <img src="1000069743.png" alt="Big Mumbai Game Banner" class="banner-img">
+        </div>
+
+        <div class="logo-wrapper">
+            <img src="1000069742.jpg" alt="BMB Logo" class="logo-img">
+        </div>
+
+        <div class="content">
+            <h1 class="game-title">Big Mumbai Game</h1>
+            <p class="game-subtitle">Official Premium Club</p>
+
+            <div class="badges-container">
+                <div class="badge-box">
+                    <span>Withdrawal</span>
+                    <strong>100% Fast</strong>
+                </div>
+                <div class="badge-box">
+                    <span>Support</span>
+                    <strong>24/7 Active</strong>
+                </div>
+                <div class="badge-box">
+                    <span>Trust</span>
+                    <strong>Verified</strong>
+                </div>
+            </div>
+
+            <a href="https://t.me/+tnkRry3DUidhZmUx" class="cta-btn" target="_blank">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-1-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.66-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.97-.74 3.79-1.65 6.32-2.74 7.57-3.27 3.59-1.51 4.33-1.77 4.82-1.78.11 0 .35.03.5.15.13.1.17.24.19.34.02.07.03.24.01.41z"/>
+                </svg>
+                Join Telegram Club
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
